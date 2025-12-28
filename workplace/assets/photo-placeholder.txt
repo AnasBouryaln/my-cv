@@ -1,0 +1,6 @@
+Le fichier `photo.jpg` n'a pas encore été ajouté.
+
+Placez votre photo (nommée exactement `photo.jpg`) dans ce dossier `assets/` pour qu'elle apparaisse sur la page.
+Format recommandé : JPG ou PNG, carré ou proche du carré. Taille recommandée : au moins 600×600 px.
+
+Si vous voulez que j'ajoute l'image pour vous, uploadez-la à nouveau via l'interface et je la copierai ici automatiquement.
